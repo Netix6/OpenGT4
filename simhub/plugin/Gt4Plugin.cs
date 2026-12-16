@@ -17,7 +17,7 @@ using SimHub.Plugins;
 using SimHub.Plugins.Devices;
 using SimHub.Plugins.Devices.DeviceExtensions;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     [PluginDescription("Settings and firmware updates for the OpenGT4 wheel, in the GT4 tab of its device page")]
     [PluginAuthor("gt4-firmware")]
@@ -31,14 +31,14 @@ namespace Gt4Volant
             try {
                 Assembly dll = Assembly.GetExecutingAssembly();
                 string content;
-                using (Stream s = dll.GetManifestResourceStream("Gt4Volant.device.json"))
+                using (Stream s = dll.GetManifestResourceStream("OpenGT4.device.json"))
                 using (var reader = new StreamReader(s)) {
                     content = reader.ReadToEnd();
                 }
                 // Wheel drawing: LED page background and device thumbnail.
                 var pictures = new Dictionary<string, byte[]>();
                 foreach (string name in new[] { "buttoneditor.png", "thumbnail.png" }) {
-                    using (Stream s = dll.GetManifestResourceStream("Gt4Volant." + name))
+                    using (Stream s = dll.GetManifestResourceStream("OpenGT4." + name))
                     using (var m = new MemoryStream()) {
                         if (s == null) {
                             SimHub.Logging.Current.Warn("OpenGT4: picture " + name + " missing from the DLL, not installed");

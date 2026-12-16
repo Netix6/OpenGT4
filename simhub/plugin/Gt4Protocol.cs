@@ -6,7 +6,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public static class Gt4Protocol
     {

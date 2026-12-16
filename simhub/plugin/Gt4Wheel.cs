@@ -4,7 +4,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     // Joystick input report (ID 1): 16-bit X, Y, Z, Rx axes, then 64 buttons (17 bytes; the 13-byte, 32-button report
     // of older firmwares is still read).
@@ -140,7 +140,7 @@ namespace Gt4Volant
 
         // Left paddles, as on the drawing: vertices { x, y, corner radius }. The right
         // ones are their mirror. Top: buttons 14 (left) and 13 (right); bottom: Rx (left) and Z (right) axes. The plugin
-        // draws them under simhub/volant_devant.png (the drawing without paddles).
+        // draws them under simhub/wheel_front.png (the drawing without paddles).
         public static readonly int[][] PaddleUpLeft = {
             new[] { 152, 175, 6 }, new[] { 223, 175, 4 }, new[] { 223, 217, 3 },
             new[] { 199, 217, 4 }, new[] { 195, 293, 10 }, new[] { 153, 293, 10 },

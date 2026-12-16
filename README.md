@@ -14,7 +14,7 @@ The firmware runs behind Simagic's own USB bootloader, which stays in the wheel.
 
 ## Install
 
-1. Close SimHub, copy `Gt4Volant.dll` into SimHub's folder (`C:\Program Files (x86)\SimHub` by default), then start SimHub. The plugin installs the OpenGT4 device definition.
+1. Close SimHub, copy `OpenGT4.dll` into SimHub's folder (`C:\Program Files (x86)\SimHub` by default), then start SimHub. The plugin installs the OpenGT4 device definition.
 2. Restart SimHub once more so it reads the definition, then add the wheel: Devices, Add device, OpenGT4.
 3. Close SimPro. On the wheel's device page, open the **GT4** tab, click **Update firmware…** and pick `gt4.bin`. This works from the Simagic firmware too. Keep the wheel plugged in while it writes, about 10 s. If the update stops halfway, the wheel stays in update mode: unplug it, plug it back in, then update again.
 
@@ -35,7 +35,7 @@ Tools, on Windows:
 
 ```
 make          # build/gt4.bin, the firmware to pick in the GT4 tab
-make plugin   # build/plugin/Gt4Volant.dll
+make plugin   # build/plugin/OpenGT4.dll
 make clean
 ```
 

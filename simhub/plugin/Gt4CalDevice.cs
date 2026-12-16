@@ -4,7 +4,7 @@
 using System;
 using HidSharp;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public sealed class Gt4CalDevice : IDisposable
     {

@@ -7,7 +7,7 @@ using System.Diagnostics;
 using System.Threading;
 using HidSharp;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public class Gt4Updater
     {

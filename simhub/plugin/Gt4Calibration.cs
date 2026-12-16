@@ -6,7 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     // 12 ADC values (0-4095) in firmware order: bottom right (rest, full, rest deadzone, full deadzone), bottom left
     // (same), top right (rest, threshold), top left (rest, threshold).

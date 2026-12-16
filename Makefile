@@ -84,21 +84,21 @@ $(ASM_OBJ): $(BUILD)/%.o: %.s
 clean:
 	rm -rf $(BUILD)
 
-# SimHub plugin (simhub/plugin/): build/plugin/Gt4Volant.dll (with simhub/device.json inside), built with the .NET Framework C# 5 compiler that
+# SimHub plugin (simhub/plugin/): build/plugin/OpenGT4.dll (with simhub/device.json inside), built with the .NET Framework C# 5 compiler that
 # ships with Windows and the SimHub DLLs. Options are written "-x" because Git Bash would turn "/x" into a path.
 CSC      ?= C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe
 SIMHUB   ?= C:/Program Files (x86)/SimHub
 NETFX    := C:/Windows/Microsoft.NET/Framework64/v4.0.30319
 plugin:
 	@mkdir -p $(BUILD)/plugin
-	"$(CSC)" -nologo -codepage:65001 -warnaserror -target:library "-out:build\plugin\Gt4Volant.dll" \
+	"$(CSC)" -nologo -codepage:65001 -warnaserror -target:library "-out:build\plugin\OpenGT4.dll" \
 	    -r:"$(SIMHUB)/SimHub.Plugins.dll" -r:"$(SIMHUB)/GameReaderCommon.dll" -r:"$(SIMHUB)/HidSharp.dll" \
 	    -r:"$(NETFX)/WPF/PresentationFramework.dll" -r:"$(NETFX)/WPF/PresentationCore.dll" \
 	    -r:"$(NETFX)/WPF/WindowsBase.dll" -r:"$(NETFX)/System.Xaml.dll" \
 	    -r:"$(SIMHUB)/Newtonsoft.Json.dll" -r:"$(SIMHUB)/SimHub.Logging.dll" -r:"$(SIMHUB)/log4net.dll" \
-	    "-resource:simhub\device.json,Gt4Volant.device.json" \
-	    "-resource:simhub\volant_devant.png,Gt4Volant.volant_devant.png" \
-	    "-resource:simhub\buttoneditor.png,Gt4Volant.buttoneditor.png" "-resource:simhub\thumbnail.png,Gt4Volant.thumbnail.png" \
+	    "-resource:simhub\device.json,OpenGT4.device.json" \
+	    "-resource:simhub\wheel_front.png,OpenGT4.wheel_front.png" \
+	    "-resource:simhub\buttoneditor.png,OpenGT4.buttoneditor.png" "-resource:simhub\thumbnail.png,OpenGT4.thumbnail.png" \
 	    "simhub\plugin\Gt4Plugin.cs" "simhub\plugin\Gt4Updater.cs" "simhub\plugin\Gt4Protocol.cs" \
 	    "simhub\plugin\Gt4Definition.cs" "simhub\plugin\Gt4Calibration.cs" "simhub\plugin\Gt4CalDevice.cs" \
 	    "simhub\plugin\Gt4CalPanel.cs" "simhub\plugin\Gt4Wheel.cs" "simhub\plugin\Gt4WheelView.cs" \

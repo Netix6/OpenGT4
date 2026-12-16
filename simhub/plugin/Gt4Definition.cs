@@ -9,7 +9,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public static class Gt4Definition
     {

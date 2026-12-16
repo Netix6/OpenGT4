@@ -8,7 +8,7 @@ using System.Threading;
 using System.Windows;
 using System.Windows.Controls;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public class Gt4CalPanel : StackPanel
     {

@@ -10,7 +10,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public class Gt4KeysPanel : StackPanel
     {

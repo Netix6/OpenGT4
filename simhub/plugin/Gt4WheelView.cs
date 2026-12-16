@@ -17,7 +17,7 @@ using System.Windows.Threading;
 using Path = System.Windows.Shapes.Path;
 using HidSharp;
 
-namespace Gt4Volant
+namespace OpenGT4
 {
     public class Gt4WheelView : Viewbox
     {
@@ -147,7 +147,7 @@ namespace Gt4Volant
         static ImageSource LoadDrawing()
         {
             try {
-                using (Stream s = Assembly.GetExecutingAssembly().GetManifestResourceStream("Gt4Volant.volant_devant.png")) {
+                using (Stream s = Assembly.GetExecutingAssembly().GetManifestResourceStream("OpenGT4.wheel_front.png")) {
                     if (s == null) {
                         return null;
                     }
