@@ -1,0 +1,9 @@
+build/
+
+# Tool paths specific to each PC (see the Makefile).
+local.mk
+
+# The original Simagic firmware must never enter this repo.
+*.bin
+*.hex
+*.elf

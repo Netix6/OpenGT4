@@ -1,0 +1,120 @@
+{
+  "DescriptorUniqueId": "24a4106f-0d06-4205-b85b-30b8bdd0dcb8",
+  "LastModified": "2026-12-08T07:21:23.7542669Z",
+  "SchemaVersion": 1,
+  "MinimumSimHubVersion": "9.13.11",
+  "DeviceDescription": {
+    "BrandName": "OpenGT",
+    "ProductName": "4",
+    "WebsiteUrl": null,
+    "ContactPageUrl": null,
+    "LegalPageURL": null
+  },
+  "LedsFeature": {
+    "IsIndividualLedsSectionEnabled": false,
+    "PhysicalLedsMappings": {
+      "ShowZeroBasedPhysicalIndices": false,
+      "Items": [
+        {
+          "SourceRole": 2,
+          "SourceIndex": 3
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 2
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 0
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 1
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 4
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 5
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 6
+        },
+        {
+          "SourceRole": 2,
+          "SourceIndex": 7
+        }
+      ]
+    },
+    "LogicalButtonsSection": {
+      "IsButtonEditorEnabled": true,
+      "Items": [
+        {
+          "Left": 112,
+          "Top": 35,
+          "Width": 51
+        },
+        {
+          "Left": 210,
+          "Top": 105,
+          "Width": 51
+        },
+        {
+          "Left": 207,
+          "Top": 235,
+          "Width": 51
+        },
+        {
+          "Left": 234,
+          "Top": 299,
+          "Width": 51
+        },
+        {
+          "Left": 682,
+          "Top": 35,
+          "Width": 51
+        },
+        {
+          "Left": 584,
+          "Top": 105,
+          "Width": 51
+        },
+        {
+          "Left": 587,
+          "Top": 235,
+          "Width": 51
+        },
+        {
+          "Left": 560,
+          "Top": 299,
+          "Width": 51
+        }
+      ],
+      "TitleOverride": null,
+      "IsEnabled": true
+    },
+    "IsEnabled": true
+  },
+  "HardwareInterface": {
+    "HardwareInterface": {
+      "IsSerialNumberPickerEnabled": false,
+      "HIDUsagePage": "0x01",
+      "HIDUsage": "0x04",
+      "HIDReportId": "0x68",
+      "HIDFansReportId": "0x69",
+      "HIDMotorsReportId": "0x6A",
+      "EnableShutdownReport": true,
+      "EnableConnectReport": false,
+      "HIDReportSize": 64,
+      "DeviceDetection": {
+        "Vid": "0x1209",
+        "Pid": "0x01"
+      },
+      "TypeName": "LedsStandardHIDProtocol"
+    }
+  },
+  "IsLocked": false
+}
