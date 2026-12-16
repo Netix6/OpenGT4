@@ -6,11 +6,11 @@ The firmware runs behind Simagic's own USB bootloader, which stays in the wheel.
 
 ## What the wheel does
 
-- **USB controller**: one device for Windows and SimHub. The bottom paddles are axes, the top paddles and everything else are buttons.
-- **Rear switch**: SET sends buttons 1 to 32. Mode 2 sends the same controls as buttons 33 to 64. Mode 1 types the keyboard keys you pick in the plugin; controls without a key stay controller buttons, and the top paddles always shift gears.
-- **Dual clutch** on the Y axis, with a bite point. Set it on the wheel: hold the right knob for 3 s, then turn it; press the knob again, or wait 5 s, to save. The plugin has a slider for it too.
-- **Paddle calibration**: a wizard in the plugin, with a deadzone at each end of the bottom paddles, saved on the wheel. Without a saved calibration, the wheel calibrates itself at power-up.
-- **Button LEDs** driven by SimHub's standard HID LED protocol. When SimHub is closed, the wheel plays colors you stored from SimHub (a loop of up to 12 s), or a soft white.
+- One USB device for Windows and SimHub: the bottom paddles are axes, the top paddles and every other control are buttons.
+- The rear switch picks what the controls send. SET: buttons 1 to 32. Mode 2: the same controls as buttons 33 to 64. Mode 1: the keyboard keys you pick in the plugin; controls without a key stay controller buttons, and the top paddles always shift gears.
+- A dual clutch on the Y axis, with a bite point you set on the wheel: hold the right knob for 3 s, then turn it; press the knob again, or wait 5 s, to save. The plugin has a slider for it too.
+- Paddle calibration from a wizard in the plugin, with a deadzone at each end of the bottom paddles, saved on the wheel. Without a saved calibration, the wheel calibrates itself at power-up.
+- SimHub drives the button LEDs with its standard HID LED protocol. When SimHub is closed, the wheel plays colors you stored from SimHub (a loop of up to 12 s), or a soft white.
 
 ## Install
 
@@ -31,7 +31,7 @@ Tools, on Windows:
 - Arm GNU Toolchain (`winget install -e --id Arm.GnuArmEmbeddedToolchain`)
 - GNU make (`winget install -e --id ezwinports.make`)
 - zig, used as the C compiler for the PC (`pip install ziglang`)
-- SimHub installed, for the plugin: its DLLs are referenced at build time. The C# compiler comes with Windows (.NET Framework 4).
+- SimHub installed, for the plugin: the build references its DLLs. The C# compiler comes with Windows (.NET Framework 4).
 
 ```
 make          # build/gt4.bin, the firmware to pick in the GT4 tab
@@ -46,7 +46,7 @@ HOSTCC := C:/Users/me/.venvs/zig/Scripts/python.exe -m ziglang cc
 SIMHUB := D:/SimHub
 ```
 
-The code compiles with `-Werror`.
+Any compiler warning stops the build (`-Werror`).
 
 ## Where it writes in flash
 
