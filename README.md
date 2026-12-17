@@ -14,6 +14,11 @@ Simagic's bootloader stays in the wheel, so you can go back to the Simagic firmw
 
 Tested on a GT4-C, the carbon version, with four paddles. Wheels with only the two top paddles: not tested yet.
 
+## Planned
+
+- Wireless over 2.4 GHz, with the radio already on the wheel's board.
+- Wheel profiles, to switch between several sets of settings.
+
 ## Guides
 
 - [Install](docs/install.md): the SimHub plugin, then the firmware
