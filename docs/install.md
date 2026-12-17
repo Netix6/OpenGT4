@@ -11,7 +11,7 @@ You need SimHub on Windows, the wheel plugged in over USB, and two files: `OpenG
 
 ## 2. Wheel in SimHub
 
-Devices, Add device, OpenGT4. The wheel's device page now has a **GT4** tab.
+Devices, Add device, OpenGT4. The wheel's device page now has a **GT4** tab ([what it looks like](using-the-wheel.md)).
 
 ## 3. Firmware
 

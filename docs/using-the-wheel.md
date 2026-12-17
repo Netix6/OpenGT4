@@ -2,6 +2,8 @@
 
 Everything below is set in the wheel's **GT4** tab in SimHub and saved on the wheel, so it stays the same on another PC or without SimHub.
 
+![The GT4 tab in SimHub: shortcuts on the wheel, live wheel drawing, Mode 1 keys, clutch, colors without SimHub, paddle calibration and firmware update](plugin-gt4-tab.png)
+
 ## Rear switch
 
 | Position | What the controls send |
@@ -10,7 +12,7 @@ Everything below is set in the wheel's **GT4** tab in SimHub and saved on the wh
 | Mode 2 | the same controls as buttons 33 to 64 |
 | Mode 1 | the keyboard keys you pick in the GT4 tab |
 
-In Mode 1, a control with a key types that key instead of acting as a controller button. Controls without a key stay controller buttons, and the top paddles always shift gears. To pick a key, click a control on the wheel drawing (or pick it in the list), then press the key. Knob turns are only in the list.
+In Mode 1, a control with a key types that key instead of acting as a controller button. Controls without a key stay controller buttons, and the top paddles always shift gears. To pick a key, click a control on the wheel drawing (or pick it in the list), click **Set key…**, then press the key. Knob turns are only in the list.
 
 ## Paddles
 
