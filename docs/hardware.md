@@ -18,7 +18,7 @@ To run USB through your quick release instead of the mini-USB cable, solder four
 - These pads are wired to the mini-USB connector: use either the mini-USB or the quick release wires, never both at once.
 - L and H are also the CAN bus of the stock firmware. OpenGT4 keeps the CAN chip (VP230) in standby, so they carry USB only.
 - Keep D+ and D− twisted together and as short as you can.
-- P8, in the middle of the board, is where a Simagic base feeds 5 V through the quick release (left pin ground, right pin 5 V). Whether it is the same 5 V as the VCC pad has not been checked yet: power the wheel from one source only.
+- P8, in the middle of the board, is where a Simagic base feeds 5 V through the quick release (left pin ground, right pin 5 V). It is the same 5 V as the VCC pad: power the wheel from USB or from the base, never both.
 
 ## ST-Link (P1)
 
