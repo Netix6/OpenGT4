@@ -2,7 +2,7 @@
 
 Open firmware for the Simagic GT4 steering wheel, and a SimHub plugin that sets it up and updates it.
 
-Simagic's firmware is closed. Over USB, its bottom paddles only send on or off, and the button LEDs can't be driven. OpenGT4 replaces it with open firmware that turns the wheel into a plain USB controller. It works on any wheelbase, as long as USB reaches the wheel: a cable, or a quick release with USB passthrough.
+Simagic's firmware is closed: nobody can change what the wheel does, and over USB its button LEDs can't be driven. OpenGT4 replaces it with open firmware that turns the wheel into a plain USB controller. It works on any wheelbase, as long as USB reaches the wheel: a cable, or a quick release with USB passthrough.
 
 - No driver and no Simagic software: Windows sees a standard controller, read 1000 times per second (250 with Simagic's firmware).
 - Progressive bottom paddles, with a dual clutch and a bite point.
