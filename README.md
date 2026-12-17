@@ -12,17 +12,12 @@ The firmware runs behind Simagic's own USB bootloader, which stays in the wheel.
 - Paddle calibration from a wizard in the plugin, with a deadzone at each end of the bottom paddles, saved on the wheel. Without a saved calibration, the wheel calibrates itself at power-up.
 - SimHub drives the button LEDs with its standard HID LED protocol. When SimHub is closed, the wheel plays colors you stored from SimHub (a loop of up to 12 s), or a soft white.
 
-## Install
+## Guides
 
-1. Close SimHub, copy `OpenGT4.dll` into SimHub's folder (`C:\Program Files (x86)\SimHub` by default), then start SimHub. The plugin installs the OpenGT4 device definition.
-2. Restart SimHub once more so it reads the definition, then add the wheel: Devices, Add device, OpenGT4.
-3. Close SimPro. On the wheel's device page, open the **GT4** tab, click **Update firmware…** and pick `gt4.bin`. This works from the Simagic firmware too. Keep the wheel plugged in while it writes, about 10 s. If the update stops halfway, the wheel stays in update mode: unplug it, plug it back in, then update again.
-
-To go back to Simagic, click **Back to Simagic firmware** in the same tab. The wheel switches to update mode (GT4BOOT); then SimPro or the All Wheel Updater puts the Simagic firmware back.
-
-## If the wheel stops working
-
-Hold button 4 and the right funky up while plugging the wheel in, for 2 s. The wheel goes into update mode and **stays there, even after a replug, until you flash a firmware again**: OpenGT4 from the GT4 tab, or Simagic's with SimPro.
+- [Install](docs/install.md): the SimHub plugin, then the firmware
+- [Using the wheel](docs/using-the-wheel.md): rear switch, Mode 1 keys, calibration, dual clutch, LEDs
+- [Back to Simagic](docs/back-to-simagic.md): the Simagic firmware, and the rescue combination if the wheel stops working
+- [Hardware](docs/hardware.md): board map, USB through the quick release, ST-Link port
 
 ## Build
 
@@ -68,6 +63,7 @@ VID 0x1209 (pid.codes), PID 0x0001: the pid.codes test PID, used until OpenGT4 g
 ## Repository
 
 - `src/`: the firmware
+- `docs/`: the guides above
 - `simhub/`: the SimHub plugin (`simhub/plugin/`), its device definition and the wheel drawing
 - `ld/n32g455re.ld`: linker script, adapted from Nations'
 - `lib/nations/`: Nations' library for the N32G45x, unmodified (see `lib/nations/PROVENANCE.md`)
