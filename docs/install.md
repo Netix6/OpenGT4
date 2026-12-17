@@ -1,6 +1,6 @@
 # Install
 
-You need SimHub on Windows, the wheel plugged in over USB, and two files: `OpenGT4.dll` (the SimHub plugin) and `gt4.bin` (the firmware). There is no release yet: build them as described in the [README](../README.md#build).
+You need SimHub on Windows, the wheel plugged in over USB, and two files: `OpenGT4.dll` (the SimHub plugin) and `gt4.bin` (the firmware). Get them from the [Releases page](https://github.com/Netix6/OpenGT4/releases), or build them as described in the [README](../README.md#build).
 
 ## 1. Plugin
 
