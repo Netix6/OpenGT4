@@ -1,18 +1,18 @@
 # OpenGT4
 
-Open firmware for the Simagic GT4 steering wheel (Nations N32G455 MCU), and a SimHub plugin that sets it up and updates it over USB.
+Open firmware for the Simagic GT4 steering wheel, and a SimHub plugin that sets it up and updates it.
+
+Simagic's firmware is closed. Over USB, its bottom paddles only send on or off, and the button LEDs can't be driven. OpenGT4 replaces it with open firmware that turns the wheel into a plain USB controller. It works on any wheelbase, as long as USB reaches the wheel: a cable, or a quick release with USB passthrough.
+
+- No driver and no Simagic software: Windows sees a standard controller, read 1000 times per second (250 with Simagic's firmware).
+- Progressive bottom paddles, with a dual clutch and a bite point.
+- Button LEDs driven by SimHub, and colors that stay when SimHub is closed.
+- A second layer of buttons, and a keyboard mode on the rear switch.
+- Calibration and settings saved on the wheel.
+
+Simagic's bootloader stays in the wheel, so you can go back to the Simagic firmware at any time. OpenGT4 is not made by or affiliated with Simagic. Use it at your own risk.
 
 Tested on a GT4-C, the carbon version, with four paddles. Wheels with only the two top paddles: not tested yet.
-
-The firmware runs behind Simagic's own USB bootloader, which stays in the wheel. You can go back to the Simagic firmware at any time with SimPro or Simagic's All Wheel Updater. OpenGT4 is not made by or affiliated with Simagic. Use it at your own risk.
-
-## What the wheel does
-
-- One USB device for Windows and SimHub: the bottom paddles are axes, the top paddles and every other control are buttons.
-- The rear switch picks what the controls send. SET: buttons 1 to 32. Mode 2: the same controls as buttons 33 to 64. Mode 1: the keyboard keys you pick in the plugin; controls without a key stay controller buttons, and the top paddles always shift gears.
-- A dual clutch on the Y axis, with a bite point you set on the wheel: hold the right knob for 3 s, then turn it; press the knob again, or wait 5 s, to save. The plugin has a slider for it too.
-- Paddle calibration from a wizard in the plugin, with a deadzone at each end of the bottom paddles, saved on the wheel. Without a saved calibration, the wheel calibrates itself at power-up.
-- SimHub drives the button LEDs with its standard HID LED protocol. When SimHub is closed, the wheel plays colors you stored from SimHub (a loop of up to 12 s), or a soft white.
 
 ## Guides
 
