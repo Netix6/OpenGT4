@@ -1,6 +1,8 @@
 # OpenGT4
 
-Open firmware for the Simagic GT4-C steering wheel (Nations N32G455 MCU), and a SimHub plugin that sets it up and updates it over USB.
+Open firmware for the Simagic GT4 steering wheel (Nations N32G455 MCU), and a SimHub plugin that sets it up and updates it over USB.
+
+Tested on a GT4-C, the carbon version, with four paddles. Wheels with only the two top paddles: not tested yet.
 
 The firmware runs behind Simagic's own USB bootloader, which stays in the wheel. You can go back to the Simagic firmware at any time with SimPro or Simagic's All Wheel Updater. OpenGT4 is not made by or affiliated with Simagic. Use it at your own risk.
 
